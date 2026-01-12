@@ -101,10 +101,10 @@ export default function Pricing() {
 
         <div className="container relative z-10">
           <div className="max-w-3xl">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif" }}>
+            <h1 className="text-4xl md:text-5xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
               Simple, Transparent Pricing
             </h1>
-            <p className="text-lg text-foreground mb-8">
+            <p className="text-lg mb-8" style={{ color: "#000000" }}>
               Choose the perfect plan for your team. No hidden fees, cancel anytime.
             </p>
           </div>
@@ -128,14 +128,14 @@ export default function Pricing() {
                   </div>
                 )}
 
-                <h3 className="text-2xl font-bold mb-2" style={{ fontFamily: "Poppins, sans-serif" }}>
+                <h3 className="text-2xl font-bold mb-2" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
                   {plan.name}
                 </h3>
-                <p className="text-muted-foreground text-sm mb-6">{plan.description}</p>
+                <p className="text-sm mb-6" style={{ color: "#000000" }}>{plan.description}</p>
 
                 <div className="mb-8">
                   <span className="text-4xl font-bold text-primary">{plan.price}</span>
-                  {plan.period && <span className="text-muted-foreground">{plan.period}</span>}
+                  {plan.period && <span style={{ color: "#000000" }}>{plan.period}</span>}
                 </div>
 
                 <Button
@@ -159,8 +159,9 @@ export default function Pricing() {
                       )}
                       <span
                         className={`text-sm ${
-                          feature.included ? "text-foreground" : "text-muted-foreground line-through"
+                          feature.included ? "" : "line-through"
                         }`}
+                        style={{ color: "#000000" }}
                       >
                         {feature.name}
                       </span>
@@ -177,7 +178,7 @@ export default function Pricing() {
       <section className="py-20 md:py-32 bg-gradient-to-b from-transparent via-blue-900/5 to-transparent">
         <div className="container">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ fontFamily: "Poppins, sans-serif" }}>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
               Detailed Feature Comparison
             </h2>
           </div>
@@ -186,10 +187,10 @@ export default function Pricing() {
             <table className="w-full text-sm">
               <thead>
                 <tr className="border-b border-border">
-                  <th className="text-left py-4 px-4 font-bold">Feature</th>
-                  <th className="text-center py-4 px-4 font-bold">Starter</th>
-                  <th className="text-center py-4 px-4 font-bold">Professional</th>
-                  <th className="text-center py-4 px-4 font-bold">Enterprise</th>
+                  <th className="text-left py-4 px-4 font-bold" style={{ color: "#000000" }}>Feature</th>
+                  <th className="text-center py-4 px-4 font-bold" style={{ color: "#000000" }}>Starter</th>
+                  <th className="text-center py-4 px-4 font-bold" style={{ color: "#000000" }}>Professional</th>
+                  <th className="text-center py-4 px-4 font-bold" style={{ color: "#000000" }}>Enterprise</th>
                 </tr>
               </thead>
               <tbody>
@@ -206,10 +207,10 @@ export default function Pricing() {
                   { feature: "SLA", starter: "No", pro: "No", ent: "Yes" },
                 ].map((row, idx) => (
                   <tr key={idx} className="border-b border-border hover:bg-white/5 transition-smooth">
-                    <td className="py-4 px-4 font-semibold">{row.feature}</td>
-                    <td className="text-center py-4 px-4">{row.starter}</td>
-                    <td className="text-center py-4 px-4">{row.pro}</td>
-                    <td className="text-center py-4 px-4">{row.ent}</td>
+                    <td className="py-4 px-4 font-semibold" style={{ color: "#000000" }}>{row.feature}</td>
+                    <td className="text-center py-4 px-4" style={{ color: "#000000" }}>{row.starter}</td>
+                    <td className="text-center py-4 px-4" style={{ color: "#000000" }}>{row.pro}</td>
+                    <td className="text-center py-4 px-4" style={{ color: "#000000" }}>{row.ent}</td>
                   </tr>
                 ))}
               </tbody>
@@ -222,7 +223,7 @@ export default function Pricing() {
       <section className="py-20 md:py-32">
         <div className="container">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ fontFamily: "Poppins, sans-serif" }}>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
               Frequently Asked Questions
             </h2>
           </div>
@@ -230,8 +231,8 @@ export default function Pricing() {
           <div className="max-w-3xl mx-auto space-y-6">
             {faqs.map((faq, idx) => (
               <div key={idx} className="glass-card p-6">
-                <h3 className="font-bold mb-3 text-lg">{faq.question}</h3>
-                <p className="text-muted-foreground">{faq.answer}</p>
+                <h3 className="font-bold mb-3 text-lg" style={{ color: "#000000" }}>{faq.question}</h3>
+                <p style={{ color: "#000000" }}>{faq.answer}</p>
               </div>
             ))}
           </div>
@@ -242,10 +243,10 @@ export default function Pricing() {
       <section className="py-20 md:py-32">
         <div className="container">
           <div className="glass-card p-12 text-center">
-            <h2 className="text-3xl md:text-4xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif" }}>
+            <h2 className="text-3xl md:text-4xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
               Ready to Get Started?
             </h2>
-            <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
+            <p className="text-lg mb-8 max-w-2xl mx-auto" style={{ color: "#000000" }}>
               Join teams that are automating their workflows and scaling without friction.
             </p>
             <div className="flex gap-4 justify-center flex-wrap">

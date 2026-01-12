@@ -91,10 +91,10 @@ export default function Features() {
 
         <div className="container relative z-10">
           <div className="max-w-3xl">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif" }}>
+            <h1 className="text-4xl md:text-5xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
               Powerful Features for Modern Teams
             </h1>
-            <p className="text-lg text-muted-foreground mb-8">
+            <p className="text-lg mb-8" style={{ color: "#000000" }}>
               Everything you need to automate workflows, manage emails intelligently, and scale your operations without friction.
             </p>
           </div>
@@ -113,10 +113,10 @@ export default function Features() {
                       <feature.icon className="w-6 h-6 text-primary" />
                     </div>
                     <div>
-                      <h2 className="text-3xl font-bold mb-2" style={{ fontFamily: "Poppins, sans-serif" }}>
+                      <h2 className="text-3xl font-bold mb-2" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
                         {feature.title}
                       </h2>
-                      <p className="text-muted-foreground">{feature.description}</p>
+                      <p style={{ color: "#000000" }}>{feature.description}</p>
                     </div>
                   </div>
 
@@ -124,7 +124,7 @@ export default function Features() {
                     {feature.details.map((detail, didx) => (
                       <li key={didx} className="flex gap-3">
                         <CheckCircle2 className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
-                        <span className="text-foreground">{detail}</span>
+                        <span style={{ color: "#000000" }}>{detail}</span>
                       </li>
                     ))}
                   </ul>
@@ -145,10 +145,10 @@ export default function Features() {
       <section className="py-20 md:py-32 bg-gradient-to-b from-transparent via-blue-900/5 to-transparent">
         <div className="container">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ fontFamily: "Poppins, sans-serif" }}>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
               Advanced Capabilities
             </h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+            <p className="text-lg max-w-2xl mx-auto" style={{ color: "#000000" }}>
               Built for scale with enterprise-grade features
             </p>
           </div>
@@ -159,8 +159,8 @@ export default function Features() {
                 <div className="p-3 bg-primary/20 rounded-lg w-fit mb-4 group-hover:bg-primary/30 transition-smooth">
                   <feature.icon className="w-6 h-6 text-primary" />
                 </div>
-                <h3 className="font-bold mb-2">{feature.title}</h3>
-                <p className="text-sm text-muted-foreground">{feature.description}</p>
+                <h3 className="font-bold mb-2" style={{ color: "#000000" }}>{feature.title}</h3>
+                <p className="text-sm" style={{ color: "#000000" }}>{feature.description}</p>
               </div>
             ))}
           </div>
@@ -171,10 +171,10 @@ export default function Features() {
       <section className="py-20 md:py-32">
         <div className="container">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ fontFamily: "Poppins, sans-serif" }}>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
               How Operan Compares
             </h2>
-            <p className="text-lg text-muted-foreground">
+            <p className="text-lg" style={{ color: "#000000" }}>
               More flexible, more transparent, more powerful
             </p>
           </div>

@@ -199,10 +199,10 @@ export default function FAQ() {
 
         <div className="container relative z-10">
           <div className="max-w-2xl">
-            <h1 className="text-5xl md:text-6xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif" }}>
+            <h1 className="text-5xl md:text-6xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
               Frequently Asked Questions
             </h1>
-            <p className="text-xl text-muted-foreground mb-8">
+            <p className="text-xl mb-8" style={{ color: "#000000" }}>
               Find answers to common questions about Operon. Can't find what you're looking for? Contact our support team.
             </p>
           </div>
@@ -221,7 +221,7 @@ export default function FAQ() {
                   }
                   className="w-full flex items-center justify-between p-6 glass-card hover:shadow-md transition-smooth"
                 >
-                  <h2 className="text-2xl font-bold text-left" style={{ fontFamily: "Poppins, sans-serif" }}>
+                  <h2 className="text-2xl font-bold text-left" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
                     {category.title}
                   </h2>
                   <ChevronDown
@@ -235,8 +235,8 @@ export default function FAQ() {
                   <div className="space-y-4 mt-4">
                     {category.questions.map((item, idx) => (
                       <div key={idx} className="glass-card p-6">
-                        <h3 className="font-bold text-lg mb-3">{item.q}</h3>
-                        <p className="text-muted-foreground">{item.a}</p>
+                        <h3 className="font-bold text-lg mb-3" style={{ color: "#000000" }}>{item.q}</h3>
+                        <p style={{ color: "#000000" }}>{item.a}</p>
                       </div>
                     ))}
                   </div>
@@ -251,10 +251,10 @@ export default function FAQ() {
       <section className="py-20 md:py-32 bg-secondary/30">
         <div className="container">
           <div className="glass-card p-12 text-center max-w-2xl mx-auto">
-            <h2 className="text-3xl md:text-4xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif" }}>
+            <h2 className="text-3xl md:text-4xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
               Still Have Questions?
             </h2>
-            <p className="text-lg text-muted-foreground mb-8">
+            <p className="text-lg mb-8" style={{ color: "#000000" }}>
               Our support team is here to help. Reach out anytime.
             </p>
             <div className="flex gap-4 justify-center flex-wrap">

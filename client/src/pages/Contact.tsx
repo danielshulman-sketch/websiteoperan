@@ -46,10 +46,10 @@ export default function Contact() {
 
         <div className="container relative z-10">
           <div className="max-w-2xl">
-            <h1 className="text-5xl md:text-6xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif" }}>
+            <h1 className="text-5xl md:text-6xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
               Get in Touch
             </h1>
-            <p className="text-xl text-muted-foreground mb-8">
+            <p className="text-xl mb-8" style={{ color: "#000000" }}>
               Have questions about Operon? Want to see it in action? We're here to help.
             </p>
           </div>
@@ -62,7 +62,7 @@ export default function Contact() {
           <div className="grid md:grid-cols-2 gap-12">
             {/* Contact Information */}
             <div>
-              <h2 className="text-3xl font-bold mb-8" style={{ fontFamily: "Poppins, sans-serif" }}>
+              <h2 className="text-3xl font-bold mb-8" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
                 Contact Information
               </h2>
 
@@ -70,9 +70,9 @@ export default function Contact() {
                 <div className="flex gap-4">
                   <Mail className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
                   <div>
-                    <h3 className="font-bold mb-1">Email</h3>
-                    <p className="text-muted-foreground">support@operon.io</p>
-                    <p className="text-sm text-muted-foreground mt-1">We'll respond within 24 hours</p>
+                    <h3 className="font-bold mb-1" style={{ color: "#000000" }}>Email</h3>
+                    <p style={{ color: "#000000" }}>support@operon.io</p>
+                    <p className="text-sm mt-1" style={{ color: "#000000" }}>We'll respond within 24 hours</p>
                   </div>
                 </div>
 
@@ -97,7 +97,7 @@ export default function Contact() {
 
               {/* Trust Signals */}
               <div className="mt-12 pt-8 border-t border-border">
-                <h3 className="font-bold mb-6">Why Choose Operon?</h3>
+                <h3 className="font-bold mb-6" style={{ color: "#000000" }}>Why Choose Operon?</h3>
                 <ul className="space-y-3">
                   {[
                     "Enterprise-grade security",
@@ -108,7 +108,7 @@ export default function Contact() {
                   ].map((item, idx) => (
                     <li key={idx} className="flex gap-3">
                       <CheckCircle2 className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
-                      <span>{item}</span>
+                      <span style={{ color: "#000000" }}>{item}</span>
                     </li>
                   ))}
                 </ul>
@@ -121,8 +121,8 @@ export default function Contact() {
                 {submitted ? (
                   <div className="text-center py-12">
                     <CheckCircle2 className="w-16 h-16 text-green-500 mx-auto mb-4" />
-                    <h3 className="text-2xl font-bold mb-2">Thank You!</h3>
-                    <p className="text-muted-foreground mb-4">
+                    <h3 className="text-2xl font-bold mb-2" style={{ color: "#000000" }}>Thank You!</h3>
+                    <p className="mb-4" style={{ color: "#000000" }}>
                       We've received your message and will get back to you shortly.
                     </p>
                     <p className="text-sm text-muted-foreground">
@@ -132,7 +132,7 @@ export default function Contact() {
                 ) : (
                   <form onSubmit={handleSubmit} className="space-y-6">
                     <div>
-                      <label className="block text-sm font-bold mb-2">Full Name *</label>
+                      <label className="block text-sm font-bold mb-2" style={{ color: "#000000" }}>Full Name *</label>
                       <input
                         type="text"
                         name="name"
@@ -145,7 +145,7 @@ export default function Contact() {
                     </div>
 
                     <div>
-                      <label className="block text-sm font-bold mb-2">Email Address *</label>
+                      <label className="block text-sm font-bold mb-2" style={{ color: "#000000" }}>Email Address *</label>
                       <input
                         type="email"
                         name="email"
@@ -158,7 +158,7 @@ export default function Contact() {
                     </div>
 
                     <div>
-                      <label className="block text-sm font-bold mb-2">Company Name *</label>
+                      <label className="block text-sm font-bold mb-2" style={{ color: "#000000" }}>Company Name *</label>
                       <input
                         type="text"
                         name="company"
@@ -171,7 +171,7 @@ export default function Contact() {
                     </div>
 
                     <div>
-                      <label className="block text-sm font-bold mb-2">Team Size</label>
+                      <label className="block text-sm font-bold mb-2" style={{ color: "#000000" }}>Team Size</label>
                       <select
                         name="teamSize"
                         value={formData.teamSize}

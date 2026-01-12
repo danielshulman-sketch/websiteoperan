@@ -18,10 +18,10 @@ export default function Home() {
         <div className="container relative z-10">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <h1 className="text-5xl md:text-6xl font-bold mb-6 text-foreground" style={{ fontFamily: "Poppins, sans-serif" }}>
+              <h1 className="text-5xl md:text-6xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
                 Your business command centre.
               </h1>
-              <p className="text-xl text-foreground mb-8">
+              <p className="text-xl mb-8" style={{ color: "#000000" }}>
                 Tasks, email, AI, and integrations — all in one place. Replace messy inboxes, scattered task lists, and disconnected tools with a single, secure dashboard.
               </p>
               <div className="flex gap-4 flex-wrap">
@@ -44,10 +44,10 @@ export default function Home() {
       <section className="py-20 md:py-32 bg-secondary/30">
         <div className="container">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ fontFamily: "Poppins, sans-serif" }}>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
               Everything Your Team Needs
             </h2>
-            <p className="text-lg text-foreground max-w-2xl mx-auto">
+            <p className="text-lg max-w-2xl mx-auto" style={{ color: "#000000" }}>
               Designed for clarity, control, and efficiency
             </p>
           </div>
@@ -88,7 +88,7 @@ export default function Home() {
               <div key={idx} className="glass-card p-6 hover:shadow-md transition-smooth">
                 <feature.icon className="w-8 h-8 text-primary mb-4" />
                 <h3 className="font-bold text-lg mb-2">{feature.title}</h3>
-                <p className="text-muted-foreground text-sm">{feature.description}</p>
+                <p className="text-muted-foreground text-sm" style={{color: '#000000'}}>{feature.description}</p>
               </div>
             ))}
           </div>
@@ -99,10 +99,10 @@ export default function Home() {
       <section className="py-20 md:py-32">
         <div className="container">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ fontFamily: "Poppins, sans-serif" }}>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
               Simple Setup, Immediate Value
             </h2>
-            <p className="text-lg text-foreground max-w-2xl mx-auto">
+            <p className="text-lg max-w-2xl mx-auto" style={{ color: "#000000" }}>
               Get up and running in minutes, not days
             </p>
           </div>
@@ -132,10 +132,10 @@ export default function Home() {
       <section className="py-20 md:py-32 bg-secondary/30">
         <div className="container">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ fontFamily: "Poppins, sans-serif" }}>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
               Built for Growing Teams
             </h2>
-            <p className="text-lg text-foreground max-w-2xl mx-auto">
+            <p className="text-lg max-w-2xl mx-auto" style={{ color: "#000000" }}>
               From small businesses to mid-market operations
             </p>
           </div>
@@ -173,10 +173,10 @@ export default function Home() {
         <div className="container">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-3xl md:text-4xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif" }}>
-                Enterprise-Grade Security
-              </h2>
-              <p className="text-muted-foreground mb-8">
+            <h2 className="text-3xl md:text-4xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
+              Enterprise-Grade Security
+            </h2>
+            <p className="mb-8" style={{ color: "#000000" }}>
                 Your data is your business. We treat it accordingly with industry-standard security practices.
               </p>
               <ul className="space-y-4">
@@ -190,7 +190,7 @@ export default function Home() {
                 ].map((item, idx) => (
                   <li key={idx} className="flex gap-3">
                     <Shield className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
-                    <span>{item}</span>
+                    <span style={{ color: "#000000" }}>{item}</span>
                   </li>
                 ))}
               </ul>
@@ -207,10 +207,10 @@ export default function Home() {
       <section className="py-20 md:py-32 bg-secondary/30">
         <div className="container">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ fontFamily: "Poppins, sans-serif" }}>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
               Connect Your Tools
             </h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+            <p className="text-lg max-w-2xl mx-auto" style={{ color: "#000000" }}>
               Integrate with 50+ tools including Slack, Google Sheets, Stripe, and more
             </p>
           </div>
@@ -239,10 +239,10 @@ export default function Home() {
       <section className="py-20 md:py-32 bg-secondary/30">
         <div className="container">
           <div className="glass-card p-12 text-center max-w-2xl mx-auto">
-            <h2 className="text-3xl md:text-4xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif" }}>
+            <h2 className="text-3xl md:text-4xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
               Ready to Simplify Your Operations?
             </h2>
-            <p className="text-lg text-muted-foreground mb-8">
+            <p className="text-lg mb-8" style={{ color: "#000000" }}>
               Join teams that are replacing chaos with clarity. Start your free trial today—no credit card required.
             </p>
             <div className="flex gap-4 justify-center flex-wrap">

@@ -77,10 +77,10 @@ export default function Integrations() {
 
         <div className="container relative z-10">
           <div className="max-w-3xl">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif" }}>
+            <h1 className="text-4xl md:text-5xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
               Connect Your Entire Tech Stack
             </h1>
-            <p className="text-lg text-foreground mb-8">
+            <p className="text-lg mb-8" style={{ color: "#000000" }}>
               Operan integrates with 50+ tools and services. Connect the platforms you already use and automate your entire workflow.
             </p>
           </div>
@@ -94,10 +94,10 @@ export default function Integrations() {
             {integrationCategories.map((category, idx) => (
               <div key={idx}>
                 <div className="mb-8">
-                  <h2 className="text-2xl md:text-3xl font-bold mb-2" style={{ fontFamily: "Poppins, sans-serif" }}>
+                  <h2 className="text-2xl md:text-3xl font-bold mb-2" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
                     {category.name}
                   </h2>
-                  <p className="text-foreground">{category.description}</p>
+                  <p style={{ color: "#000000" }}>{category.description}</p>
                 </div>
 
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -105,9 +105,9 @@ export default function Integrations() {
                     <div key={iidx} className="glass-card p-6 hover:bg-white/15 transition-smooth group">
                       <div className="flex items-start gap-3 mb-3">
                         <CheckCircle2 className="w-5 h-5 text-primary flex-shrink-0 mt-0.5 group-hover:scale-110 transition-smooth" />
-                        <h3 className="font-bold text-lg">{integration.name}</h3>
+                        <h3 className="font-bold text-lg" style={{ color: "#000000" }}>{integration.name}</h3>
                       </div>
-                      <p className="text-sm text-muted-foreground">{integration.description}</p>
+                      <p className="text-sm" style={{ color: "#000000" }}>{integration.description}</p>
                     </div>
                   ))}
                 </div>
