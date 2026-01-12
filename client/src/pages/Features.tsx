@@ -90,13 +90,18 @@ export default function Features() {
         <div className="absolute top-0 right-0 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl pointer-events-none" />
 
         <div className="container relative z-10">
-          <div className="max-w-3xl">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
-              Powerful Features for Modern Teams
-            </h1>
-            <p className="text-lg mb-8" style={{ color: "#000000" }}>
-              Everything you need to automate workflows, manage emails intelligently, and scale your operations without friction.
-            </p>
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+              <h1 className="text-4xl md:text-5xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
+                Powerful Features for Modern Teams
+              </h1>
+              <p className="text-lg mb-8" style={{ color: "#ffffff" }}>
+                Everything you need to automate workflows, manage emails intelligently, and scale your operations without friction. Built for clarity, control, and efficiency.
+              </p>
+            </div>
+            <div className="hidden md:block">
+              <img src="/images/feature-automation.png" alt="Features" className="w-full h-auto rounded-lg shadow-2xl" />
+            </div>
           </div>
         </div>
       </section>

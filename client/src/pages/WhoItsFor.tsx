@@ -85,13 +85,18 @@ export default function WhoItsFor() {
         <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-background to-background pointer-events-none" />
 
         <div className="container relative z-10">
-          <div className="max-w-2xl">
-            <h1 className="text-5xl md:text-6xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif" }}>
-              Built for Growing Teams
-            </h1>
-            <p className="text-xl text-muted-foreground mb-8">
-              From small businesses to mid-market operations, Operon replaces chaos with clarity.
-            </p>
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+              <h1 className="text-5xl md:text-6xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
+                Built for Growing Teams
+              </h1>
+              <p className="text-xl mb-8" style={{ color: "#ffffff" }}>
+                From small businesses to mid-market operations, Operan replaces chaos with clarity. Designed for teams that demand control and transparency.
+              </p>
+            </div>
+            <div className="hidden md:block">
+              <img src="/images/feature-collaboration.png" alt="Who It's For" className="w-full h-auto rounded-lg shadow-2xl" />
+            </div>
           </div>
         </div>
       </section>

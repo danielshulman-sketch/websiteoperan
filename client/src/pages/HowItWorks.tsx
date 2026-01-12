@@ -87,13 +87,18 @@ export default function HowItWorks() {
         <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-background to-background pointer-events-none" />
 
         <div className="container relative z-10">
-          <div className="max-w-2xl">
-            <h1 className="text-5xl md:text-6xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif" }}>
-              How It Works
-            </h1>
-            <p className="text-xl text-muted-foreground mb-8">
-              Simple step-by-step setup. Get up and running in minutes, not days.
-            </p>
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+              <h1 className="text-5xl md:text-6xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif", color: "#000000" }}>
+                How It Works
+              </h1>
+              <p className="text-xl mb-8" style={{ color: "#ffffff" }}>
+                Simple step-by-step setup. Get up and running in minutes, not days. Full control over your data and workflows.
+              </p>
+            </div>
+            <div className="hidden md:block">
+              <img src="/images/hero-background.png" alt="How It Works" className="w-full h-auto rounded-lg shadow-2xl" />
+            </div>
           </div>
         </div>
       </section>
