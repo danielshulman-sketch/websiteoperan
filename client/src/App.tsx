@@ -15,6 +15,8 @@ import Blog from "./pages/Blog";
 import HowItWorks from "./pages/HowItWorks";
 import WhoItsFor from "./pages/WhoItsFor";
 import Security from "./pages/Security";
+import Contact from "./pages/Contact";
+import FAQ from "./pages/FAQ";
 
 
 function Router() {
@@ -27,6 +29,8 @@ function Router() {
       <Route path={"/how-it-works"} component={HowItWorks} />
       <Route path={"/who-its-for"} component={WhoItsFor} />
       <Route path={"/security"} component={Security} />
+      <Route path={"/contact"} component={Contact} />
+      <Route path={"/faq"} component={FAQ} />
       <Route path={"/docs"} component={Docs} />
       <Route path={"/blog"} component={Blog} />
       <Route path={"/404"} component={NotFound} />

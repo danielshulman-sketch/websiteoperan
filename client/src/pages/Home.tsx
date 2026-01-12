@@ -228,24 +228,71 @@ export default function Home() {
         </div>
       </section>
 
-      {/* CTA Section */}
+      {/* Testimonials */}
       <section className="py-20 md:py-32">
+        <div className="container">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ fontFamily: "Poppins, sans-serif" }}>
+              Trusted by Growing Teams
+            </h2>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+              See what teams are saying about Operon
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+            {[
+              {
+                quote: "Operon has transformed how we manage our operations. What used to take hours now takes minutes.",
+                author: "Sarah Johnson",
+                role: "Operations Manager",
+                company: "Tech Startup Inc.",
+              },
+              {
+                quote: "The AI-powered email management alone has saved us countless hours. It's a game-changer for our agency.",
+                author: "Michael Chen",
+                role: "Agency Owner",
+                company: "Digital Solutions Co.",
+              },
+              {
+                quote: "Security and control were our top priorities. Operon delivers both without compromising on ease of use.",
+                author: "Emily Rodriguez",
+                role: "CEO",
+                company: "Enterprise Services Ltd.",
+              },
+            ].map((testimonial, idx) => (
+              <div key={idx} className="glass-card p-8">
+                <p className="text-muted-foreground mb-6 italic">\"{ testimonial.quote }\"</p>
+                <div>
+                  <p className="font-bold">{testimonial.author}</p>
+                  <p className="text-sm text-muted-foreground">{testimonial.role}</p>
+                  <p className="text-sm text-primary">{testimonial.company}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="py-20 md:py-32 bg-secondary/30">
         <div className="container">
           <div className="glass-card p-12 text-center max-w-2xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif" }}>
               Ready to Simplify Your Operations?
             </h2>
             <p className="text-lg text-muted-foreground mb-8">
-              Join teams that are replacing chaos with clarity. Start your free trial today.
+              Join teams that are replacing chaos with clarity. Start your free trial today—no credit card required.
             </p>
             <div className="flex gap-4 justify-center flex-wrap">
               <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground gap-2">
-                Get Started <ArrowRight className="w-4 h-4" />
+                Start Free Trial <ArrowRight className="w-4 h-4" />
               </Button>
               <Button size="lg" variant="outline" className="border-border hover:bg-secondary">
-                Request a Demo
+                Schedule a Demo
               </Button>
             </div>
+            <p className="text-sm text-muted-foreground mt-6">30-day free trial • No credit card required • Cancel anytime</p>
           </div>
         </div>
       </section>

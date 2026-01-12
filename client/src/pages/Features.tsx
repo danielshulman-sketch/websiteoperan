@@ -3,15 +3,16 @@ import { CheckCircle2, ArrowRight, Mail, CheckSquare, Zap, Users, Lock, BarChart
 
 /**
  * Features Page - Comprehensive feature showcase
- * Design: Dark theme with glassmorphic cards and detailed feature breakdowns
+ * Design: Light theme with professional B2B messaging
+ * Focus: Clarity, control, efficiency, and trust
  */
 
 export default function Features() {
   const mainFeatures = [
     {
       icon: Mail,
-      title: "Email Intelligence",
-      description: "AI-powered email classification, automatic task extraction, and intelligent drafting",
+      title: "Email Management",
+      description: "Securely connect and intelligently manage all your email accounts in one place",
       details: [
         "Connect Gmail, Outlook, Yahoo, or custom IMAP servers",
         "Automatic email-to-task conversion with AI",
@@ -34,8 +35,8 @@ export default function Features() {
     },
     {
       icon: Zap,
-      title: "Multi-AI Support",
-      description: "Choose your preferred AI provider with full control",
+      title: "AI Assistance",
+      description: "AI-powered email drafting, classification, and task extraction with full cost control",
       details: [
         "Support for OpenAI, Anthropic Claude, and Google Gemini",
         "Flexible API key management",
@@ -46,8 +47,8 @@ export default function Features() {
     },
     {
       icon: Users,
-      title: "Team Collaboration",
-      description: "Keep your team aligned with real-time updates",
+      title: "Team & Admin Controls",
+      description: "User roles, task assignment, activity tracking, and complete admin oversight",
       details: [
         "Assign tasks to team members",
         "Admin dashboard for team oversight",

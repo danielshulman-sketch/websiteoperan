@@ -3,7 +3,8 @@ import { CheckCircle2, ArrowRight, X } from "lucide-react";
 
 /**
  * Pricing Page - Transparent pricing with multiple tiers
- * Design: Dark theme with highlighted premium tier
+ * Design: Light theme with professional B2B messaging
+ * Focus: Clarity, value, and trust
  */
 
 export default function Pricing() {
@@ -12,7 +13,7 @@ export default function Pricing() {
       name: "Starter",
       price: "Free",
       period: "",
-      description: "Perfect for individuals and small teams",
+      description: "Try Operon risk-free with full access for 30 days",
       features: [
         { name: "Up to 3 users", included: true },
         { name: "Email sync (1 account)", included: true },
@@ -30,7 +31,7 @@ export default function Pricing() {
       name: "Professional",
       price: "$29",
       period: "/month",
-      description: "For growing teams and power users",
+      description: "For growing teams managing multiple workflows",
       features: [
         { name: "Up to 10 users", included: true },
         { name: "Unlimited email accounts", included: true },
@@ -48,7 +49,7 @@ export default function Pricing() {
       name: "Enterprise",
       price: "Custom",
       period: "",
-      description: "For organizations with advanced needs",
+      description: "For large teams with custom requirements and dedicated support",
       features: [
         { name: "Unlimited users", included: true },
         { name: "All Professional features", included: true },
