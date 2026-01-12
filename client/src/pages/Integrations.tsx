@@ -80,7 +80,7 @@ export default function Integrations() {
             <h1 className="text-4xl md:text-5xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif" }}>
               Connect Your Entire Tech Stack
             </h1>
-            <p className="text-lg text-muted-foreground mb-8">
+            <p className="text-lg text-foreground mb-8">
               Operan integrates with 50+ tools and services. Connect the platforms you already use and automate your entire workflow.
             </p>
           </div>
@@ -97,7 +97,7 @@ export default function Integrations() {
                   <h2 className="text-2xl md:text-3xl font-bold mb-2" style={{ fontFamily: "Poppins, sans-serif" }}>
                     {category.name}
                   </h2>
-                  <p className="text-muted-foreground">{category.description}</p>
+                  <p className="text-foreground">{category.description}</p>
                 </div>
 
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">

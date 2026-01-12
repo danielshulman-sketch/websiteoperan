@@ -21,7 +21,7 @@ export default function Home() {
               <h1 className="text-5xl md:text-6xl font-bold mb-6 text-foreground" style={{ fontFamily: "Poppins, sans-serif" }}>
                 Your business command centre.
               </h1>
-              <p className="text-xl text-muted-foreground mb-8">
+              <p className="text-xl text-foreground mb-8">
                 Tasks, email, AI, and integrations — all in one place. Replace messy inboxes, scattered task lists, and disconnected tools with a single, secure dashboard.
               </p>
               <div className="flex gap-4 flex-wrap">
@@ -47,7 +47,7 @@ export default function Home() {
             <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ fontFamily: "Poppins, sans-serif" }}>
               Everything Your Team Needs
             </h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+            <p className="text-lg text-foreground max-w-2xl mx-auto">
               Designed for clarity, control, and efficiency
             </p>
           </div>
@@ -102,7 +102,7 @@ export default function Home() {
             <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ fontFamily: "Poppins, sans-serif" }}>
               Simple Setup, Immediate Value
             </h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+            <p className="text-lg text-foreground max-w-2xl mx-auto">
               Get up and running in minutes, not days
             </p>
           </div>
@@ -135,7 +135,7 @@ export default function Home() {
             <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ fontFamily: "Poppins, sans-serif" }}>
               Built for Growing Teams
             </h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+            <p className="text-lg text-foreground max-w-2xl mx-auto">
               From small businesses to mid-market operations
             </p>
           </div>
@@ -233,51 +233,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Testimonials */}
-      <section className="py-20 md:py-32">
-        <div className="container">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ fontFamily: "Poppins, sans-serif" }}>
-              Trusted by Growing Teams
-            </h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              See what teams are saying about Operon
-            </p>
-          </div>
 
-          <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
-            {[
-              {
-                quote: "Operon has transformed how we manage our operations. What used to take hours now takes minutes.",
-                author: "Sarah Johnson",
-                role: "Operations Manager",
-                company: "Tech Startup Inc.",
-              },
-              {
-                quote: "The AI-powered email management alone has saved us countless hours. It's a game-changer for our agency.",
-                author: "Michael Chen",
-                role: "Agency Owner",
-                company: "Digital Solutions Co.",
-              },
-              {
-                quote: "Security and control were our top priorities. Operon delivers both without compromising on ease of use.",
-                author: "Emily Rodriguez",
-                role: "CEO",
-                company: "Enterprise Services Ltd.",
-              },
-            ].map((testimonial, idx) => (
-              <div key={idx} className="glass-card p-8">
-                <p className="text-muted-foreground mb-6 italic">\"{ testimonial.quote }\"</p>
-                <div>
-                  <p className="font-bold">{testimonial.author}</p>
-                  <p className="text-sm text-muted-foreground">{testimonial.role}</p>
-                  <p className="text-sm text-primary">{testimonial.company}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* CTA Section */}
       <section className="py-20 md:py-32 bg-secondary/30">

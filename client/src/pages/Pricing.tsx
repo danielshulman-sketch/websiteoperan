@@ -104,7 +104,7 @@ export default function Pricing() {
             <h1 className="text-4xl md:text-5xl font-bold mb-6" style={{ fontFamily: "Poppins, sans-serif" }}>
               Simple, Transparent Pricing
             </h1>
-            <p className="text-lg text-muted-foreground mb-8">
+            <p className="text-lg text-foreground mb-8">
               Choose the perfect plan for your team. No hidden fees, cancel anytime.
             </p>
           </div>
