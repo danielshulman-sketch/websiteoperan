@@ -183,10 +183,10 @@ export default function Features() {
             <table className="w-full text-sm">
               <thead>
                 <tr className="border-b border-border">
-                  <th className="text-left py-4 px-4 font-bold">Feature</th>
-                  <th className="text-center py-4 px-4 font-bold">Operan</th>
-                  <th className="text-center py-4 px-4 font-bold">Competitor A</th>
-                  <th className="text-center py-4 px-4 font-bold">Competitor B</th>
+                  <th className="text-left py-4 px-4 font-bold" style={{ color: "#ffffff" }}>Feature</th>
+                  <th className="text-center py-4 px-4 font-bold" style={{ color: "#ffffff" }}>Operan</th>
+                  <th className="text-center py-4 px-4 font-bold" style={{ color: "#ffffff" }}>Competitor A</th>
+                  <th className="text-center py-4 px-4 font-bold" style={{ color: "#ffffff" }}>Competitor B</th>
                 </tr>
               </thead>
               <tbody>
@@ -202,7 +202,7 @@ export default function Features() {
                   { feature: "Immediate Availability", operan: true, a: false, b: true },
                 ].map((row, idx) => (
                   <tr key={idx} className="border-b border-border hover:bg-white/5 transition-smooth">
-                    <td className="py-4 px-4">{row.feature}</td>
+                    <td className="py-4 px-4" style={{ color: "#ffffff" }}>{row.feature}</td>
                     <td className="text-center py-4 px-4">
                       {row.operan ? (
                         <CheckCircle2 className="w-5 h-5 text-primary mx-auto" />

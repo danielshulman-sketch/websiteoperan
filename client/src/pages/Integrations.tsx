@@ -128,7 +128,7 @@ export default function Integrations() {
             <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ fontFamily: "Poppins, sans-serif" }}>
               How Integrations Work
             </h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+            <p className="text-lg max-w-2xl mx-auto" style={{ color: "#ffffff" }}>
               Simple OAuth authentication and API key management
             </p>
           </div>
@@ -155,8 +155,8 @@ export default function Integrations() {
                 <div className="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center mx-auto mb-4">
                   <span className="text-lg font-bold text-primary">{item.step}</span>
                 </div>
-                <h3 className="font-bold mb-2 text-lg">{item.title}</h3>
-                <p className="text-sm text-muted-foreground">{item.description}</p>
+                <h3 className="font-bold mb-2 text-lg" style={{ color: "#000000" }}>{item.title}</h3>
+                <p className="text-sm" style={{ color: "#ffffff" }}>{item.description}</p>
               </div>
             ))}
           </div>

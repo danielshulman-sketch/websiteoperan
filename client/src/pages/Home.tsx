@@ -120,8 +120,8 @@ export default function Home() {
                 <div className="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center mx-auto mb-3">
                   <span className="font-bold text-primary text-lg">{item.step}</span>
                 </div>
-                <h4 className="font-bold mb-1">{item.title}</h4>
-                <p className="text-xs text-muted-foreground">{item.desc}</p>
+                <h4 className="font-bold mb-1" style={{ color: "#000000" }}>{item.title}</h4>
+                <p className="text-xs" style={{ color: "#ffffff" }}>{item.desc}</p>
               </div>
             ))}
           </div>
@@ -160,8 +160,8 @@ export default function Home() {
               },
             ].map((item, idx) => (
               <div key={idx} className="glass-card p-6">
-                <h3 className="font-bold text-lg mb-2">{item.title}</h3>
-                <p className="text-muted-foreground text-sm">{item.description}</p>
+                <h3 className="font-bold text-lg mb-2" style={{ color: "#000000" }}>{item.title}</h3>
+                <p className="text-sm" style={{ color: "#ffffff" }}>{item.description}</p>
               </div>
             ))}
           </div>
@@ -225,8 +225,8 @@ export default function Home() {
               { name: "AI Providers", tools: "OpenAI, Claude, Gemini" },
             ].map((category, idx) => (
               <div key={idx} className="glass-card p-6 text-center">
-                <h4 className="font-bold mb-2">{category.name}</h4>
-                <p className="text-sm text-muted-foreground">{category.tools}</p>
+                <h4 className="font-bold mb-2" style={{ color: "#000000" }}>{category.name}</h4>
+                <p className="text-sm" style={{ color: "#ffffff" }}>{category.tools}</p>
               </div>
             ))}
           </div>
@@ -253,7 +253,7 @@ export default function Home() {
                 Schedule a Demo
               </Button>
             </div>
-            <p className="text-sm text-muted-foreground mt-6">30-day free trial • No credit card required • Cancel anytime</p>
+            <p className="text-sm mt-6" style={{ color: "#ffffff" }}>30-day free trial • No credit card required • Cancel anytime</p>
           </div>
         </div>
       </section>
