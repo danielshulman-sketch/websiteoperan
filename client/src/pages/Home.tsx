@@ -16,20 +16,25 @@ export default function Home() {
         <div className="absolute top-0 right-0 w-96 h-96 bg-blue-100/30 rounded-full blur-3xl pointer-events-none" />
 
         <div className="container relative z-10">
-          <div className="max-w-2xl">
-            <h1 className="text-5xl md:text-6xl font-bold mb-6 text-foreground" style={{ fontFamily: "Poppins, sans-serif" }}>
-              Your business command centre.
-            </h1>
-            <p className="text-xl text-muted-foreground mb-8">
-              Tasks, email, AI, and integrations — all in one place. Replace messy inboxes, scattered task lists, and disconnected tools with a single, secure dashboard.
-            </p>
-            <div className="flex gap-4 flex-wrap">
-              <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground gap-2">
-                Get Started <ArrowRight className="w-4 h-4" />
-              </Button>
-              <Button size="lg" variant="outline" className="border-border hover:bg-secondary">
-                Request a Demo
-              </Button>
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+              <h1 className="text-5xl md:text-6xl font-bold mb-6 text-foreground" style={{ fontFamily: "Poppins, sans-serif" }}>
+                Your business command centre.
+              </h1>
+              <p className="text-xl text-muted-foreground mb-8">
+                Tasks, email, AI, and integrations — all in one place. Replace messy inboxes, scattered task lists, and disconnected tools with a single, secure dashboard.
+              </p>
+              <div className="flex gap-4 flex-wrap">
+                <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground gap-2">
+                  Get Started <ArrowRight className="w-4 h-4" />
+                </Button>
+                <Button size="lg" variant="outline" className="border-border hover:bg-secondary">
+                  Request a Demo
+                </Button>
+              </div>
+            </div>
+            <div className="hidden md:block">
+              <img src="/images/hero-background.png" alt="Operon Dashboard" className="w-full rounded-lg shadow-lg" />
             </div>
           </div>
         </div>
