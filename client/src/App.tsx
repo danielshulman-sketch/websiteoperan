@@ -3,14 +3,26 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
 import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
+import Header from "./components/Header";
+import Footer from "./components/Footer";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
+import Features from "./pages/Features";
+import Integrations from "./pages/Integrations";
+import Pricing from "./pages/Pricing";
+import Docs from "./pages/Docs";
+import Blog from "./pages/Blog";
 
 
 function Router() {
   return (
     <Switch>
       <Route path={"/"} component={Home} />
+      <Route path={"/features"} component={Features} />
+      <Route path={"/integrations"} component={Integrations} />
+      <Route path={"/pricing"} component={Pricing} />
+      <Route path={"/docs"} component={Docs} />
+      <Route path={"/blog"} component={Blog} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
@@ -32,7 +44,11 @@ function App() {
       >
         <TooltipProvider>
           <Toaster />
-          <Router />
+          <Header />
+          <main className="pt-16">
+            <Router />
+          </main>
+          <Footer />
         </TooltipProvider>
       </ThemeProvider>
     </ErrorBoundary>
