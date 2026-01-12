@@ -14,32 +14,28 @@ export default function Header() {
 
   const navLinks = [
     { label: "Features", href: "/features" },
-    { label: "Integrations", href: "/integrations" },
+    { label: "How It Works", href: "/how-it-works" },
+    { label: "Who It's For", href: "/who-its-for" },
     { label: "Pricing", href: "/pricing" },
     { label: "Docs", href: "/docs" },
-    { label: "Blog", href: "/blog" },
   ];
 
   return (
     <header className="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-border">
       <nav className="container flex items-center justify-between h-16">
         {/* Logo */}
-        <Link href="/">
-          <a className="flex items-center gap-2 hover:opacity-80 transition-smooth">
-            <img src="/images/operan-logo.png" alt="Operan Logo" className="h-8 w-auto" />
-            <span className="text-lg font-bold text-foreground hidden sm:inline" style={{ fontFamily: "Poppins, sans-serif" }}>
-              Operan
-            </span>
-          </a>
+        <Link href="/" className="flex items-center gap-2 hover:opacity-80 transition-smooth">
+          <img src="/images/operan-logo.png" alt="Operan Logo" className="h-8 w-auto" />
+          <span className="text-lg font-bold text-foreground hidden sm:inline" style={{ fontFamily: "Poppins, sans-serif" }}>
+            Operan
+          </span>
         </Link>
 
         {/* Desktop Navigation */}
         <div className="hidden md:flex items-center gap-8">
           {navLinks.map((link) => (
-            <Link key={link.href} href={link.href}>
-              <a className="text-sm text-muted-foreground hover:text-foreground transition-smooth">
-                {link.label}
-              </a>
+            <Link key={link.href} href={link.href} className="text-sm text-muted-foreground hover:text-foreground transition-smooth">
+              {link.label}
             </Link>
           ))}
           <Button className="bg-primary hover:bg-primary/90 text-primary-foreground">
@@ -65,13 +61,13 @@ export default function Header() {
         <div className="md:hidden bg-background/95 backdrop-blur-md border-b border-border">
           <div className="container py-4 space-y-3">
             {navLinks.map((link) => (
-              <Link key={link.href} href={link.href}>
-                <a
-                  className="block px-4 py-2 text-sm text-muted-foreground hover:text-foreground hover:bg-card rounded-lg transition-smooth"
-                  onClick={() => setMobileMenuOpen(false)}
-                >
-                  {link.label}
-                </a>
+              <Link
+                key={link.href}
+                href={link.href}
+                className="block px-4 py-2 text-sm text-muted-foreground hover:text-foreground hover:bg-card rounded-lg transition-smooth"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                {link.label}
               </Link>
             ))}
             <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground">

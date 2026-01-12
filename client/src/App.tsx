@@ -12,15 +12,21 @@ import Integrations from "./pages/Integrations";
 import Pricing from "./pages/Pricing";
 import Docs from "./pages/Docs";
 import Blog from "./pages/Blog";
+import HowItWorks from "./pages/HowItWorks";
+import WhoItsFor from "./pages/WhoItsFor";
+import Security from "./pages/Security";
 
 
 function Router() {
   return (
     <Switch>
-      <Route path={"/"} component={Home} />
+      <Route path={"/ "} component={Home} />
       <Route path={"/features"} component={Features} />
       <Route path={"/integrations"} component={Integrations} />
       <Route path={"/pricing"} component={Pricing} />
+      <Route path={"/how-it-works"} component={HowItWorks} />
+      <Route path={"/who-its-for"} component={WhoItsFor} />
+      <Route path={"/security"} component={Security} />
       <Route path={"/docs"} component={Docs} />
       <Route path={"/blog"} component={Blog} />
       <Route path={"/404"} component={NotFound} />
@@ -39,7 +45,7 @@ function App() {
   return (
     <ErrorBoundary>
       <ThemeProvider
-        defaultTheme="dark"
+        defaultTheme="light"
         // switchable
       >
         <TooltipProvider>

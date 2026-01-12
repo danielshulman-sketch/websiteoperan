@@ -24,23 +24,23 @@ export default function Footer() {
             <h4 className="font-bold mb-4">Product</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
               <li>
-                <Link href="/features">
-                  <a className="hover:text-foreground transition-smooth">Features</a>
+                <Link href="/features" className="hover:text-foreground transition-smooth">
+                  Features
                 </Link>
               </li>
               <li>
-                <Link href="/pricing">
-                  <a className="hover:text-foreground transition-smooth">Pricing</a>
+                <Link href="/pricing" className="hover:text-foreground transition-smooth">
+                  Pricing
                 </Link>
               </li>
               <li>
-                <Link href="/integrations">
-                  <a className="hover:text-foreground transition-smooth">Integrations</a>
+                <Link href="/integrations" className="hover:text-foreground transition-smooth">
+                  Integrations
                 </Link>
               </li>
               <li>
-                <Link href="/docs">
-                  <a className="hover:text-foreground transition-smooth">Documentation</a>
+                <Link href="/docs" className="hover:text-foreground transition-smooth">
+                  Documentation
                 </Link>
               </li>
             </ul>
@@ -55,8 +55,8 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <Link href="/blog">
-                  <a className="hover:text-foreground transition-smooth">Blog</a>
+                <Link href="/blog" className="hover:text-foreground transition-smooth">
+                  Blog
                 </Link>
               </li>
               <li>
