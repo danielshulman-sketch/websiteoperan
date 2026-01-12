@@ -131,8 +131,8 @@ export default function Features() {
                 </div>
 
                 <div className={idx % 2 === 1 ? "md:order-1" : ""}>
-                  <div className="glass-card p-8 h-96 flex items-center justify-center">
-                    <feature.icon className="w-24 h-24 text-primary/30" />
+                  <div className="glass-card p-4 h-96 flex items-center justify-center overflow-hidden">
+                    <img src={["/images/feature-automation.png", "/images/feature-collaboration.png", "/images/feature-integrations.png", "/images/hero-background.png"][idx % 4]} alt={feature.title} className="w-full h-full object-cover rounded-lg" />
                   </div>
                 </div>
               </div>
