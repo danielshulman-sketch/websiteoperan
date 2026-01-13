@@ -1,3 +1,4 @@
+import { useAuth } from "@/_core/hooks/useAuth";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, BarChart3, Mail, CheckSquare, Zap, Users, Lock, Shield } from "lucide-react";
 
@@ -8,6 +9,10 @@ import { ArrowRight, BarChart3, Mail, CheckSquare, Zap, Users, Lock, Shield } fr
  */
 
 export default function Home() {
+  // The userAuth hooks provides authentication state
+  // To implement login/logout functionality, simply call logout() or redirect to getLoginUrl()
+  let { user, loading, error, isAuthenticated, logout } = useAuth();
+
   return (
     <div className="min-h-screen bg-background text-foreground">
       {/* Hero Section */}
